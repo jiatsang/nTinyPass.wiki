@@ -4,4 +4,23 @@ Welcome to the TinyPass wiki!
 + 處理 Property and Filed 允許對 readonly 進行寫入.
 
 如下列範例 👍 
+Example Pass_001
 
+讀取所有資料列至指定資料可型別陣中 ..
+
+#+BEGIN_EXAMPLE
+SqlCommand cmd = new SqlCommand("select * from Categories", Connection);
+var Categories = TinyPass<CategoryEntry>.QueryAll(cmd.ExecuteReader());
+foreach(var category in Categories)
+{
+  Debug.Print($"{category}");
+}
+#+END_EXAMPLE
+
+Example Pass_001
+
+讀取所有資料列至指定資料可型別陣中 ..
+
+#+BEGIN_EXAMPLE
+
+#+END_EXAMPLE
