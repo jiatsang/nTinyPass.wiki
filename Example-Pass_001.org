@@ -4,7 +4,7 @@ Read All Data to List<CategoryEntry>
 
 #+BEGIN_EXAMPLE
    SqlCommand cmd = new SqlCommand("select * from Categories", Connection);
-   var Categories = TinyPass<CategoryEntry>.QueryAll(cmd.ExecuteReader());
+   var Categories = nTinyPass<CategoryEntry>.QueryAll(cmd.ExecuteReader());
    foreach(var category in Categories)
    {
      Debug.Print($"{category}");
