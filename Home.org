@@ -1,16 +1,16 @@
 Welcome to the nTinyPass wiki!
 
-+ Tiny Pass 是一個極輕量化的 DTO (Data Transfer Object) 擴充程式 , 目標為自動轉換 DataReader/DataTable 為指定物件.
++ nTinyPass 是一個極輕量化的 DTO (Data Transfer Object) 擴充程式 , 目標為自動轉換 DataReader/DataTable 為指定物件.
 + 處理 Property and Filed 允許對 readonly 進行寫入.
 
 如下列範例 👍 
 [[Example Pass_001][Example Pass_001]]
 
-讀取所有資料列至指定資料可型別陣中 ..
+讀取所有資料列至指定資料可型別陣中.
 
 #+BEGIN_EXAMPLE
 SqlCommand cmd = new SqlCommand("select * from Categories", Connection);
-var Categories = TinyPass<CategoryEntry>.QueryAll(cmd.ExecuteReader());
+var Categories = nTinyPass<CategoryEntry>.QueryAll(cmd.ExecuteReader());
 foreach(var category in Categories)
 {
   Debug.Print($"{category}");
