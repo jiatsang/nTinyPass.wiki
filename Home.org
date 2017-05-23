@@ -6,15 +6,15 @@ Welcome to the TinyPass wiki!
 如下列範例 👍 
 #+BEGIN_EXAMPLE
    SqlCommand cmd = new SqlCommand("select * from Categories", Connection);
-   var Categories = TinyPass<CategoriesEntry>.QueryAll(cmd.ExecuteReader());
-   foreach(var Categorie in Categories)
+   var Categories = TinyPass<CategoryEntry>.QueryAll(cmd.ExecuteReader());
+   foreach(var category in Categories)
    {
-     Debug.Print($"{Categorie}");
+     Debug.Print($"{category}");
    }
 #+END_EXAMPLE
 
 #+BEGIN_EXAMPLE
-   class CategoriesEntry
+   class CategoryEntry
   {
      public int CategoryID { get; set; }
      public string CategoryName { get; set; }
@@ -22,7 +22,7 @@ Welcome to the TinyPass wiki!
      public byte[] Picture { get; set; }
      public override string ToString()
      {
-       return $"CategoriesEntry (CategoryID={CategoryID} CategoryName='{CategoryName}'  Description='{Description}  Picture Size={Picture?.Length}";
+       return $"CategoryEntry (CategoryID={CategoryID} CategoryName='{CategoryName}'  Description='{Description}  Picture Size={Picture?.Length}";
      }
 }
 #+END_EXAMPLE
@@ -30,14 +30,14 @@ Welcome to the TinyPass wiki!
 **輸出結果**
 
 #+BEGIN_EXAMPLE
-CategoriesEntry (CategoryID=1 CategoryName='Beverages'  Description='Soft drinks, coffees, teas, beers, and ales'  Picture Size=10746
-CategoriesEntry (CategoryID=2 CategoryName='Condiments'  Description='Sweet and savory sauces, relishes, spreads, and seasonings'  Picture Size=10746
-CategoriesEntry (CategoryID=3 CategoryName='Confections'  Description='Desserts, candies, and sweet breads'  Picture Size=10746
-CategoriesEntry (CategoryID=4 CategoryName='Dairy Products'  Description='Cheeses'  Picture Size=10746
-CategoriesEntry (CategoryID=5 CategoryName='Grains/Cereals'  Description='Breads, crackers, pasta, and cereal'  Picture Size=10746
-CategoriesEntry (CategoryID=6 CategoryName='Meat/Poultry'  Description='Prepared meats'  Picture Size=10746
-CategoriesEntry (CategoryID=7 CategoryName='Produce'  Description='Dried fruit and bean curd'  Picture Size=10746
-CategoriesEntry (CategoryID=8 CategoryName='Seafood'  Description='Seaweed and fish'  Picture Size=10746
+CategoryEntry (CategoryID=1 CategoryName='Beverages'  Description='Soft drinks, coffees, teas, beers, and ales'  Picture Size=10746
+CategoryEntry (CategoryID=2 CategoryName='Condiments'  Description='Sweet and savory sauces, relishes, spreads, and seasonings'  Picture Size=10746
+CategoryEntry (CategoryID=3 CategoryName='Confections'  Description='Desserts, candies, and sweet breads'  Picture Size=10746
+CategoryEntry (CategoryID=4 CategoryName='Dairy Products'  Description='Cheeses'  Picture Size=10746
+CategoryEntry (CategoryID=5 CategoryName='Grains/Cereals'  Description='Breads, crackers, pasta, and cereal'  Picture Size=10746
+CategoryEntry (CategoryID=6 CategoryName='Meat/Poultry'  Description='Prepared meats'  Picture Size=10746
+CategoryEntry (CategoryID=7 CategoryName='Produce'  Description='Dried fruit and bean curd'  Picture Size=10746
+CategoryEntry (CategoryID=8 CategoryName='Seafood'  Description='Seaweed and fish'  Picture Size=10746
 #+END_EXAMPLE
 
 - 測試來源 Mocrosoft Northwind Sample Database
