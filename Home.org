@@ -24,7 +24,7 @@ Welcome to the TinyPass wiki!
        return $"CategoriesEntry (CategoryID={CategoryID} CategoryName='{CategoryName}'  Description='{Description}  Picture Size={Picture?.Length}";
      }
 }
-#+BEGIN_CLASSDEFINE
+#+END_CLASSDEFINE
 
 **輸出結果**
 
@@ -37,4 +37,4 @@ CategoriesEntry (CategoryID=5 CategoryName='Grains/Cereals'  Description='Breads
 CategoriesEntry (CategoryID=6 CategoryName='Meat/Poultry'  Description='Prepared meats'  Picture Size=10746
 CategoriesEntry (CategoryID=7 CategoryName='Produce'  Description='Dried fruit and bean curd'  Picture Size=10746
 CategoriesEntry (CategoryID=8 CategoryName='Seafood'  Description='Seaweed and fish'  Picture Size=10746
-#+BEGIN_OUTPUT
+#+END_OUTPUT
