@@ -18,7 +18,7 @@ foreach(var category in Categories)
 #+END_EXAMPLE
 
 使用匿名型取資料. 這樣子不需要為了取回少量的資料去定一個型別,, 光是型別名稱命名就是一個頭痛的問題.. 
-see Example Pass_002
+see [[Example Pass_002][Example Pass_002]]
 #+BEGIN_EXAMPLE
 SqlCommand cmd = new SqlCommand("select * from Categories", Connection);
 var category = new { CategoryID = 0, CategoryName = "" };
