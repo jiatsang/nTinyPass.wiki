@@ -4,7 +4,7 @@ Welcome to the TinyPass wiki!
 + 處理 Property and Filed 允許對 readonly 進行寫入.
 
 如下列範例 👍 
-Example Pass_001
+[[Example Pass_001][Example Pass_001]]
 
 讀取所有資料列至指定資料可型別陣中 ..
 
