@@ -1,0 +1,19 @@
+Example Pass_002
+#+BEGIN_EXAMPLE
+ SqlCommand cmd = new SqlCommand("select * from Categories", Connection);
+ var category = new { CategoryID = 0, CategoryName = "" };
+ using (var dr = cmd.ExecuteReader())
+ {
+    if (dr.Read())
+    {
+       dr.QueryFill(category);
+       Debug.Print($"{category}");
+    }
+    else
+       Debug.Print("No Data Found");
+ }
+#+END_EXAMPLE
+
+#+BEGIN_EXAMPLE
+{ CategoryID = 1, CategoryName = Beverages }
+#+END_EXAMPLE
