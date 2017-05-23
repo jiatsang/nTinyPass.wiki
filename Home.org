@@ -1,6 +1,7 @@
 Welcome to the TinyPass wiki!
 
 **Tiny Pass 是一個極輕量化的 DTO (Data Transfer Object) 擴允程式 , 目標為自動轉換 DataReader/DataTable 為指定物件.**
+ 它同會處理 Property and Filed 井允許對 readonly 進行寫入
 
 如下列範例 👍 
 #+BEGIN_EXAMPLE
